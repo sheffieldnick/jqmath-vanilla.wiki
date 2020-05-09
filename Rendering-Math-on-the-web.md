@@ -18,9 +18,9 @@ Native [MathML support is only included](https://caniuse.com/#feat=mathml) in Fi
 </tbody>
 </table>
 
-The download transfer size &amp; load <i>time-until-idle</i> of each example page was performed with FF76 on a desktop PC.
-<sup>1</sup>Zepto &ldquo;mostly supports&rdquo; many older browsers (not IE6-9) as secondary targets. Only the 100% support primary target browsers are listed above
-<sup>2</sup>KaTeX can alternatively be run server-side for compatibility with <u>all</u> browsers
+The download transfer size &amp; load <i>time-until-idle</i> of each example page was performed with FF76 on a desktop PC.<br/>
+<sup>1</sup>Zepto &ldquo;mostly supports&rdquo; many older browsers (not IE6-9) as secondary targets. Only the 100% support primary target browsers are listed above<br/>
+<sup>2</sup>KaTeX can alternatively be run server-side for compatibility with <u>all</u> browsers<br/>
 <sup>3</sup>MathJax v2.x supports older browsers including IE6-10
 
 This <a href="https://www.intmath.com/cg5/katex-mathjax-comparison.php">KaTeX and MathJax Comparison Demo</a> by Murray Bourne is useful, with processing &amp; loading times.
