@@ -11,7 +11,7 @@ Native [MathML support is only included](https://caniuse.com/#feat=mathml) in Fi
     <td>8</td><td>&nbsp;81.9</td><td>1.03s</td><td>0.90s</td><td>IE6+, FF2+, Chrome, Safari 3+, Opera 9+</td></tr>
 <tr><td><b><a href='https://katex.org/' target='_blank' title='KaTeX homepage'>KaTeX</a></b><sup>2</sup></td><td>v0.11.1<br/>Sep-2019</td><td>[<a href='katex.html'>example page</a>]</td>
     <td class='bad'>14</td><td class='bad'>215.7</td><td>1.67s</td><td>1.19s</td><td>IE9+, Edge, FF?, Chrome ?, Safari ?, Opera ?</td></tr>
-<tr><td>**[MathJax with polyfill](https://www.mathjax.org/)**<sup>3</sup></td><td>v3.0.5<br/>Mar-2020</td><td>[<a href='mathjax.html'>example page</a>]</td>
+<tr><td><b><a href='https://www.mathjax.org/' target='_blank' title='MathJax homepage'>MathJax with polyfill</a></b><sup>3</sup></td><td>v3.0.5<br/>Mar-2020</td><td>[<a href='mathjax.html'>example page</a>]</td>
     <td class='bad'>15</td><td class='bad'>291.6</td><td class='bad'>3.67s</td><td class='bad'>2.66s</td><td>IE11+, Edge, FF38+, Chrome 29+, Safari 9+, Opera 33+, iOS 9+, Android 4+</td></tr>
 </tbody>
 </table>
